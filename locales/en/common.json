@@ -1,1 +1,191 @@
-{"about":{"cards":{"cushion":{"desc":"Dual-density foam tuned for all-day comfort.","title":"Real cushioning"},"returns":{"desc":"Demo or not — every pair ships with a 30-day easy return in this store.","title":"30-day returns"},"shipping":{"desc":"Free demo shipping on every order over $100.","title":"Free shipping over $100"}},"sub":"VOLT Kicks started with one idea: a sneaker that looks fast standing still. Every pair in this store is a demo — try the filters, switch colourways, and check out with a demo order.","title":"Built for the street"},"cart":{"add":"Add to cart","checkout":"Checkout — Demo","clear":"Clear cart","close":"Close cart","empty":"Your cart is empty.","emptyHint":"Add a pair from the collection to get started.","remove":"Remove","size":"Size","subtotal":"Subtotal","title":"Your Cart","total":"Total"},"checkout":{"address":"Shipping address","addressError":"Please enter a shipping address.","back":"Back to cart","confirmBody":"This is a demo order. No payment was taken and no sneakers are really on their way — but your pair is reserved in this demo.","confirmTitle":"Order confirmed!","continue":"Keep shopping","demoNote":"Demo checkout: no payment is taken and nothing is really ordered.","email":"Email address","emailError":"Please enter a valid email address.","name":"Your name","nameError":"Please enter your name.","orderNumber":"Demo order","placeOrder":"Place demo order"},"common":{"close":"Close","demo":"Demo","language":"العربية"},"detail":{"addToCart":"Add to cart","added":"Added to your cart","colorway":"Colour","outOfStock":"Out of stock","qty":"Quantity","reviews":"reviews","selectSize":"Select a size","selectSizeHint":"Please pick a size first — sizes marked out are unavailable.","size":"Size (EU)","view":"View details"},"drop":{"days":"Days","hours":"Hours","live":"Live now","minutes":"Min","seconds":"Sec","sub":"The Volt Runner X1 in Volt Green drops in limited numbers. When the timer hits zero, the drop opens.","title":"Next drop in"},"filters":{"allBrands":"All brands","allPrices":"All prices","brand":"Brand","clear":"Clear filters","from100to150":"$100 – $150","noResults":"No sneakers match your search. Try a different brand, price or keyword.","over150":"Over $150","price":"Price","results":"sneakers found","search":"Search sneakers…","searchLabel":"Search","sort":"Sort","sortName":"Name A–Z","sortPriceAsc":"Price: low to high","sortPriceDesc":"Price: high to low","title":"The Collection","under100":"Under $100"},"footer":{"demo":"Demo store — all sneakers, prices and details are for demonstration only. No real orders are taken.","rights":"VOLT Kicks. All rights reserved.","tagline":"Run the night."},"hero":{"badge":"New drop · Volt Runner X1","cta":"Shop the collection","ctaSecondary":"See the drop","sub":"Performance sneakers built for the street. Bold colours, real cushioning, zero compromises — and every pair is a demo, so lace up and try the store.","titleA":"RUN THE","titleB":"NIGHT"},"nav":{"about":"About","cart":"Cart","drops":"Drops","shop":"Shop"},"products":{"airGlide":{"desc":"Feather-light knit upper with a responsive foam core. Made for long runs and longer days.","name":"Air Glide Pro"},"colorways":{"blackRed":"Black / Red","classicWhite":"Classic White","crimsonRush":"Crimson Rush","desertSand":"Desert Sand","electroPink":"Electro Pink","forestGreen":"Forest Green","glacierWhite":"Glacier White","iceBlue":"Ice Blue","jetBlack":"Jet Black","midnightNavy":"Midnight Navy","mossGreen":"Moss Green","neonLime":"Neon Lime","shadowBlack":"Shadow Black","slateBlack":"Slate Black","solarOrange":"Solar Orange","voltGreen":"Volt Green"},"courtClassic":{"desc":"A retro court silhouette in premium leather. Clean lines, broken in from day one.","name":"Court Classic 88"},"neonRush":{"desc":"Maximum-energy runner with a glow-in-the-dark outsole and breathable mesh.","name":"Neon Rush Runner"},"streetFlex":{"desc":"Everyday low-top with a flexible sole and padded collar. Your daily driver.","name":"Street Flex Low"},"trailBeast":{"desc":"Aggressive lugs, waterproof shell and ankle support for rough ground.","name":"Trail Beast GTX"},"voltRunner":{"desc":"Our flagship runner. Carbon plate, volt-green energy return and a fit that locks in.","name":"Volt Runner X1"}}}
+{
+  "nav": {
+    "links": [
+      "New in",
+      "Running",
+      "Sale"
+    ],
+    "cart": "Cart",
+    "menu": "Menu",
+    "close": "Close",
+    "skip": "Skip to content",
+    "lang": "Switch to Arabic"
+  },
+  "hero": {
+    "eyebrow": "Cairo · Maadi · since 2019",
+    "title": "Sneakers you can actually run in.",
+    "subtitle": "Soleworks stocks 180 pairs across 9 brands, fits them on a real treadmill in the shop, and will not sell you a size that does not fit.",
+    "cta": "Shop new in",
+    "secondary": "Book a fitting",
+    "badge": {
+      "label": "In stock",
+      "value": "180 pairs"
+    },
+    "photoAlt": "A pair of running sneakers on a dark floor"
+  },
+  "categories": {
+    "items": [
+      "Road running · 62 pairs",
+      "Trail · 28 pairs",
+      "Everyday · 74 pairs",
+      "Basketball · 16 pairs"
+    ]
+  },
+  "products": {
+    "eyebrow": "New in",
+    "title": "Six that just landed",
+    "intro": "Every pair below is on the shelf in Maadi today. Sizes 39 to 47.",
+    "addLabel": "Add",
+    "items": [
+      {
+        "name": "Velocity 4",
+        "price": "EGP 4,850",
+        "meta": "Road · 248 g",
+        "tag": "New"
+      },
+      {
+        "name": "Dune Trail X",
+        "price": "EGP 5,200",
+        "meta": "Trail · 302 g",
+        "tag": "New"
+      },
+      {
+        "name": "Court Low 90",
+        "price": "EGP 3,400",
+        "meta": "Everyday · leather",
+        "tag": ""
+      },
+      {
+        "name": "Tempo Racer",
+        "price": "EGP 6,100",
+        "meta": "Race · carbon plate",
+        "tag": "Limited"
+      },
+      {
+        "name": "Cairo Knit",
+        "price": "EGP 3,950",
+        "meta": "Everyday · knit",
+        "tag": ""
+      },
+      {
+        "name": "Grit Mid",
+        "price": "EGP 4,300",
+        "meta": "Trail · waterproof",
+        "tag": "Sale"
+      }
+    ]
+  },
+  "spotlight": {
+    "eyebrow": "Pick of the month",
+    "title": "Velocity 4",
+    "body": "A daily trainer that does not feel like a brick after 12 km. We put 40 pairs on the treadmill and 31 people bought them the same day.",
+    "specs": [
+      {
+        "label": "Weight",
+        "value": "248 g (EU 42)"
+      },
+      {
+        "label": "Drop",
+        "value": "8 mm"
+      },
+      {
+        "label": "Stack",
+        "value": "34 mm"
+      },
+      {
+        "label": "Upper",
+        "value": "Engineered mesh"
+      }
+    ],
+    "price": "EGP 4,850",
+    "photoAlt": "Close-up of a running shoe midsole"
+  },
+  "lookbook": {
+    "eyebrow": "In the shop",
+    "title": "The wall, this week",
+    "items": [
+      {
+        "caption": "Wall one: road"
+      },
+      {
+        "caption": "Treadmill bay"
+      },
+      {
+        "caption": "Trail shelf"
+      },
+      {
+        "caption": "The fitting bench"
+      }
+    ]
+  },
+  "press": {
+    "title": "Written about",
+    "items": [
+      "Cairo Scene — the city's best sneaker shop",
+      "Runner's World Arabia — fitting done properly",
+      "Enterprise — a shop that refuses the wrong size"
+    ]
+  },
+  "news": {
+    "eyebrow": "Fittings",
+    "title": "Book the treadmill for 20 minutes",
+    "body": "Bring your own socks. We film your stride on a phone, play it back, and recommend three pairs. Free, no obligation to buy.",
+    "note": "Weekdays 12:00 to 20:00, Maadi."
+  },
+  "form": {
+    "name": "Name",
+    "email": "Email",
+    "message": "Which pair or which fitting",
+    "namePlaceholder": "Karim Mohamady",
+    "emailPlaceholder": "you@example.com",
+    "messagePlaceholder": "Velocity 4, size 43",
+    "submit": "Send",
+    "success": "Got it. We reply with stock and a fitting time.",
+    "error": "Check the name and email, then send again."
+  },
+  "footer": {
+    "blurb": "Soleworks is a 60 m² sneaker shop in Maadi with a treadmill, 180 pairs on the wall and no interest in selling you the wrong size.",
+    "columns": [
+      {
+        "title": "Shop",
+        "links": [
+          "New in",
+          "Road running",
+          "Trail",
+          "Sale"
+        ]
+      },
+      {
+        "title": "Visit",
+        "links": [
+          "Maadi, Cairo",
+          "Fittings",
+          "Returns",
+          "Size guide"
+        ]
+      },
+      {
+        "title": "Contact",
+        "links": [
+          "WhatsApp",
+          "Instagram",
+          "Email"
+        ]
+      }
+    ],
+    "copyright": "© 2026 Soleworks",
+    "note": "Prices in EGP, VAT included.",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookieText": "Two values in your browser: the language you picked and this notice. No tracking, no adverts.",
+    "cookieAccept": "Accept",
+    "cookieDecline": "Decline",
+    "legalClose": "Close",
+    "privacyBody": "This page keeps the language you chose and whether you dismissed this notice in localStorage. Nothing is sent to a server.\n\nNo analytics or advertising scripts run here. The form on this page is a demonstration: it validates what you type and then discards it on reload.\n\nPhotography is licensed under the Unsplash licence and stored with the site.",
+    "termsBody": "This site is a design demonstration. Nothing here sells anything, takes payment or ships a product, and prices, specifications, staff and stock are illustrative.\n\nThe design and copy are a portfolio sample; commercial reuse should be agreed with the repository owner."
+  },
+  "meta": {
+    "title": "SOLEWORKS — Sneakers you can actually run in.",
+    "description": "Soleworks stocks 180 pairs across 9 brands, fits them on a real treadmill in the shop, and will not sell you a size that does not fit."
+  }
+}
